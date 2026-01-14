@@ -39,7 +39,8 @@ The ultimate goal is to facilitate new collaborations that integrate RAF data wi
 
 Convergence research integrates knowledge, methods, and expertise from different disciplines to address complex scientific and societal challenges that cannot be solved within the boundaries of a single field.[^1] Unlike traditional interdisciplinary work that brings disciplines together, convergence research leads to the creation of new frameworks, methodologies, and solutions (see Figure 1). The outcome emerges from the integration process itself, generating breakthroughs impossible through any single discipline working alone.
 
-![Figure 1: Visualize the difference between multi-, inter-disciplinary, and transdisciplinary research. We can think of convergence research as the outcome of transdisciplinary research.][^2]
+![Figure 1: Visualize the difference between multi-, inter-disciplinary, and transdisciplinary research. We can think of convergence research as the outcome of transdisciplinary research.](images/figure1.png)
+*Figure 1: Visualize the difference between multi-, inter-disciplinary, and transdisciplinary research. We can think of convergence research as the outcome of transdisciplinary research.[^2]*
 
 ### The Convergence Research Challenge at RAF
 
@@ -63,7 +64,8 @@ Airborne data is expensive and difficult to acquire, making comprehensive observ
 
 The project focuses on creating a mechanism for collaboration and a framework for convergence research within RAF grounded in Human-Centered Design (HCD). HCD is an approach to problem-solving that prioritizes users' needs through discovery, definition, development, and delivery. Figure 2 illustrates this iterative process of diverging and converging that occurs across two major stages: first, to understand and define the right problem to solve, and then to develop and deliver the right solution. The divergence facilitates the integration of knowledge across disciplines by mandating that all perspectives are gathered and synthesized before implementation. Both the problem and solution stages require us to diverge broadly before converging, first on the right problem and then ultimately on a validated framework.
 
-![Figure 2: The "Double Diamond" of Human Centered Design developed by the UK Design Council: an iterative, non-sequential process to solve "Wicked Problems" through converging and diverging across the two stages.][^3]
+![Figure 2: The "Double Diamond" of Human Centered Design developed by the UK Design Council: an iterative, non-sequential process to solve "Wicked Problems" through converging and diverging across the two stages.](images/figure2.png)
+*Figure 2: The "Double Diamond" of Human Centered Design developed by the UK Design Council: an iterative, non-sequential process to solve "Wicked Problems" through converging and diverging across the two stages.[^3]*
 
 ---
 
